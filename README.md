@@ -510,4 +510,13 @@ app.delete("/teachers/:id", (req, res) => {
 
 app.listen(3000);
 ```
+
+
+Run these in Command Prompt in a second window while node server.js is running in the first. Windows 10 and later include curl.
+
+curl -X POST localhost:3000/teachers -H "Content-Type: application/json" -d "{\"name\":\"Ravi\",\"department\":\"CSE\",\"experience\":5,\"email\":\"ravi@nie.ac.in\"}"
+curl localhost:3000/teachers
+curl localhost:3000/teachers/1
+curl -X PUT localhost:3000/teachers/1 -H "Content-Type: application/json" -d "{\"name\":\"Ravi\",\"department\":\"ISE\",\"experience\":6,\"email\":\"ravi@nie.ac.in\"}"
+curl -X DELETE localhost:3000/teachers/1
 # labexam
