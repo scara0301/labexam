@@ -516,6 +516,16 @@ Run these in Command Prompt in a second window while node server.js is running i
 
 curl -X POST localhost:3000/teachers -H "Content-Type: application/json" -d "{\"name\":\"Ravi\",\"department\":\"CSE\",\"experience\":5,\"email\":\"ravi@nie.ac.in\"}"
 curl localhost:3000/teachers
+
+curl localhost:3000/teachers/1
+
+curl -X PUT localhost:3000/teachers/1 -H "Content-Type: application/json" -d "{\"name\":\"Ravi\",\"department\":\"ISE\",\"experience\":6,\"email\":\"ravi@nie.ac.in\"}"
+
+
+curl -X DELETE localhost:3000/teachers/1
+
+curl -X POST localhost:3000/teachers -H "Content-Type: application/json" -d "{\"name\":\"Ravi\",\"department\":\"CSE\",\"experience\":5,\"email\":\"ravi@nie.ac.in\"}"
+curl localhost:3000/teachers
 curl localhost:3000/teachers/1
 curl -X PUT localhost:3000/teachers/1 -H "Content-Type: application/json" -d "{\"name\":\"Ravi\",\"department\":\"ISE\",\"experience\":6,\"email\":\"ravi@nie.ac.in\"}"
 curl -X DELETE localhost:3000/teachers/1
